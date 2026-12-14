@@ -1,0 +1,11 @@
+{
+  "name": "taskforge-queue",
+  "version": "1.0.0",
+  "description": "Persistent priority job queue, worker pool, exponential backoff retries, DLQ, and HTTP dashboard.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}
